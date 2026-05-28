@@ -1,0 +1,18 @@
+{
+  "name": "nani-shita",
+  "version": "1.0.0",
+  "description": "昨日の行動・会話・思考から、モヤモヤの正体を言語化するアプリ",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.2"
+  }
+}
